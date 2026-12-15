@@ -135,11 +135,11 @@ export interface GalleryImage {
 }
 
 export type BlogCategory =
-  | "Beaches & Nature"
-  | "Temples & Heritage"
-  | "Stay & Rooms"
+  | "Travel Guides"
+  | "Local Attractions"
+  | "Stay Experience"
   | "Food & Dining"
-  | "Events & Travel Tips";
+  | "Events & Culture";
 
 export interface BlogSection {
   heading: string;
@@ -162,4 +162,10 @@ export interface BlogPost {
   tags: string[];
   keyTakeaways: string[];
   sections: BlogSection[];
+}
+
+export interface FaqItem {
+  id: string;
+  question: string;
+  answer: string;
 }

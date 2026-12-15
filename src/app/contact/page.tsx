@@ -9,7 +9,9 @@ import {
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { businessConfig } from "@/config/business";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { contactFaqs } from "@/data/faqs";
+import { FaqSection } from "@/components/ui/FaqSection";
+import { PageHero } from "@/components/ui/PageHero";
 import {
   buildEnquiryMessage,
   buildPhoneHref,
@@ -32,18 +34,15 @@ export default function ContactPage() {
 
   return (
     <>
-      <section className="bg-[#092E27] py-12 text-[#FAF8F2] sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            as="h1"
-            label="Contact Us"
-            title="Reach Pagadala Grand Residency"
-            description="Get in touch with our front desk for room availability, family bookings, banquet enquiries, or directions in Bapatla."
-            align="left"
-            theme="dark"
-          />
-        </div>
-      </section>
+      <PageHero
+        ariaLabel="Contact Pagadala Grand Residency"
+        label="Contact Us"
+        title="Reach Pagadala Grand Residency"
+        description="Get in touch with our front desk for room availability, family bookings, banquet enquiries, or directions in Bapatla."
+        breadcrumbLabel="Contact"
+        imageSrc="/images/blog/how-to-reach-bapatla-travel.jpg"
+        imageAlt="Scenic palm-lined road approach toward Bapatla in coastal Andhra Pradesh"
+      />
 
       <section className="bg-[#FAF8F2] py-10 sm:py-16">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 sm:gap-8 sm:px-6 lg:grid-cols-12 lg:px-8">
@@ -206,6 +205,14 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <FaqSection
+        faqs={contactFaqs}
+        label="Contact & Arrival FAQs"
+        title="Directions, Front Desk & Check-In FAQs"
+        description="Quick answers about reaching Pagadala Grand Residency, 24-hour front desk support, parking, and check-in requirements."
+        surface="ivory"
+      />
     </>
   );
 }

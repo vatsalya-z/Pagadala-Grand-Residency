@@ -11,7 +11,10 @@ import {
 } from "lucide-react";
 import { businessConfig } from "@/config/business";
 import { attractionsData } from "@/data/attractions";
+import { aboutFaqs } from "@/data/faqs";
 import { AttractionCard } from "@/components/ui/AttractionCard";
+import { FaqSection } from "@/components/ui/FaqSection";
+import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FinalCTA } from "@/components/home/FinalCTA";
 import { createPageMetadata } from "@/lib/metadata";
@@ -26,28 +29,27 @@ export const metadata = createPageMetadata({
 export default function AboutPage() {
   return (
     <>
-      <section className="bg-[#092E27] py-12 text-[#FAF8F2] sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            as="h1"
-            label="About Our Residency"
-            title="A Trusted Hotel in the Heart of Bapatla"
-            description="A 3-star hotel offering comfortable air-conditioned rooms, on-site family dining, banquet facilities, and warm hospitality."
-            align="left"
-            theme="dark"
-          />
-        </div>
-      </section>
+      <PageHero
+        ariaLabel="About Pagadala Grand Residency"
+        label="About Our Residency"
+        title="A Trusted Hotel in the Heart of Bapatla"
+        description="A 3-star hotel offering comfortable air-conditioned rooms, on-site family dining, banquet facilities, and warm hospitality."
+        breadcrumbLabel="About"
+        imageSrc="/images/pagadala-grand-exterior-residency.jpg"
+        imageAlt="Pagadala Grand Residency five-storey hotel exterior on AG College Road, Bapatla"
+      />
 
       <section className="bg-[#FAF8F2] py-10 sm:py-16">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
-          <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-[#E8E1D5] lg:col-span-6">
+          <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#E8E1D5] bg-[#FAF8F2] shadow-[0_12px_32px_rgba(9,46,39,0.08)] lg:col-span-6">
             <Image
-              src="/images/gmb/exterior-entrance-signage.jpg"
-              alt="Pagadala Grand Residency exterior and entrance in Bapatla, Andhra Pradesh"
+              src="/images/pagadala-grand-entrance-bapatla.jpg"
+              alt="Pagadala Grand Residency main entrance and Bommarillu Grand Family Restaurant signage on AG College Road, Bapatla"
               fill
+              priority
+              unoptimized
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
+              className="object-cover object-center"
             />
           </div>
 
@@ -165,6 +167,14 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <FaqSection
+        faqs={aboutFaqs}
+        label="About FAQs"
+        title="About Pagadala Grand Residency"
+        description="Learn more about our 3-star residency, connected family dining, banquet hall, and nearby Bapatla attractions."
+        surface="cream"
+      />
 
       <FinalCTA />
     </>

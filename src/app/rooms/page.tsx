@@ -1,9 +1,11 @@
 import { galleryImages } from "@/data/gallery";
+import { roomsFaqs } from "@/data/faqs";
 import { roomsData } from "@/data/rooms";
 import { FinalCTA } from "@/components/home/FinalCTA";
 import { RoomsDirectory } from "@/components/rooms/RoomsDirectory";
 import { RoomsGallerySection } from "@/components/rooms/RoomsGallerySection";
 import { RoomsHero } from "@/components/rooms/RoomsHero";
+import { FaqSection } from "@/components/ui/FaqSection";
 import { createPageMetadata } from "@/lib/metadata";
 import { getRoomsPageJsonLd } from "@/lib/structured-data";
 
@@ -29,6 +31,13 @@ export default function RoomsPage() {
       <RoomsHero />
       <RoomsDirectory rooms={roomsData} />
       <RoomsGallerySection images={roomGalleryImages} />
+      <FaqSection
+        faqs={roomsFaqs}
+        label="Room FAQs"
+        title="Questions About Our Rooms & Suites"
+        description="Helpful details on room categories, in-room amenities, check-in hours, and group stays in Bapatla."
+        surface="cream"
+      />
       <FinalCTA />
     </>
   );

@@ -17,8 +17,10 @@ import {
   getBlogPostBySlug,
   getRelatedBlogPosts,
 } from "@/data/blog";
+import { getBlogCategoryFaqs } from "@/data/faqs";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { FinalCTA } from "@/components/home/FinalCTA";
+import { FaqSection } from "@/components/ui/FaqSection";
 import { createPageMetadata } from "@/lib/metadata";
 import { getBlogPostJsonLd } from "@/lib/structured-data";
 import { formatReadableDate } from "@/lib/utils";
@@ -273,6 +275,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
         </section>
       )}
+
+      <FaqSection
+        faqs={getBlogCategoryFaqs(post.category)}
+        label={`${post.category} FAQs`}
+        title="Common Questions on This Topic"
+        description="Practical answers for travellers planning their trip and stay at Pagadala Grand Residency."
+        surface="cream"
+      />
 
       <FinalCTA />
     </>

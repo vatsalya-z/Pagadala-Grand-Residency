@@ -1,4 +1,4 @@
-import type { BlogPost } from "@/types";
+import type { BlogPost, FaqItem } from "@/types";
 import { businessConfig } from "@/config/business";
 import { hotelAmenities } from "@/data/amenities";
 import { roomsData } from "@/data/rooms";
@@ -320,5 +320,23 @@ export function getBlogPostJsonLd(post: BlogPost) {
         ],
       },
     ],
+  };
+}
+
+/**
+ * Generates Schema.org FAQPage JSON-LD matching visible FAQ questions and answers.
+ */
+export function getFaqJsonLd(faqs: FaqItem[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
   };
 }

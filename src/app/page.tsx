@@ -7,6 +7,8 @@ import { GallerySection } from "@/components/home/GallerySection";
 import { HeroSection } from "@/components/home/HeroSection";
 import { ReviewsSection } from "@/components/home/ReviewsSection";
 import { RoomsSection } from "@/components/home/RoomsSection";
+import { FaqSection } from "@/components/ui/FaqSection";
+import { homeFaqs } from "@/data/faqs";
 import { createPageMetadata } from "@/lib/metadata";
 import { getHomepageJsonLd } from "@/lib/structured-data";
 
@@ -34,6 +36,13 @@ export default function HomePage() {
       <AttractionsSection />
       <ReviewsSection />
       <GallerySection />
+      <FaqSection
+        faqs={homeFaqs}
+        label="Hotel FAQs"
+        title="Frequently Asked Questions"
+        description="Quick answers about staying at Pagadala Grand Residency in Bapatla, check-in timings, dining, and amenities."
+        surface="ivory"
+      />
       <FinalCTA />
     </>
   );

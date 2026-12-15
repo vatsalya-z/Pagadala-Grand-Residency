@@ -9,7 +9,7 @@ export const blogPosts: BlogPost[] = [
       "Plan a refreshing coastal visit to Suryalanka Beach along the Bay of Bengal—covering ideal visiting hours, family packing tips, and staying comfortably in Bapatla.",
     seoDescription:
       "Plan your visit to Suryalanka Beach near Bapatla, Andhra Pradesh with sunrise timing tips, seasonal advice, and comfortable stay options at Pagadala Grand Residency.",
-    category: "Beaches & Nature",
+    category: "Travel Guides",
     publishedAt: "2026-12-10",
     readingTime: "4 min read",
     image: "/images/suryalanka-beach-bapatla.jpg",
@@ -58,7 +58,7 @@ export const blogPosts: BlogPost[] = [
       "Looking for another serene Bay of Bengal shoreline near Bapatla? Explore what makes Vodarevu Beach ideal for unhurried seaside afternoons.",
     seoDescription:
       "Discover Vodarevu Beach on a relaxing coastal day trip from Bapatla, Andhra Pradesh, with practical tips on timings, essentials, and staying nearby.",
-    category: "Beaches & Nature",
+    category: "Local Attractions",
     publishedAt: "2026-12-08",
     readingTime: "4 min read",
     image: "/images/vodarevu-beach-andhra-pradesh.jpg",
@@ -105,11 +105,12 @@ export const blogPosts: BlogPost[] = [
       "Understand Bapatla's coastal seasons—from pleasant winter mornings to warm summer afternoons and monsoon showers—before scheduling your stay.",
     seoDescription:
       "Find out the best season to visit Bapatla, Andhra Pradesh for beaches, temple visits, and family travel, plus year-round comfort tips.",
-    category: "Beaches & Nature",
+    category: "Travel Guides",
     publishedAt: "2026-12-05",
     readingTime: "4 min read",
-    image: "/images/suryalanka-beach-bapatla.jpg",
-    imageAlt: "Morning horizon over the Bay of Bengal near Bapatla",
+    image: "/images/blog/best-time-visit-bapatla-seasons.jpg",
+    imageAlt:
+      "Sunlit emerald rice fields and coconut palm groves in coastal Bapatla during a crisp winter morning",
     tags: ["Bapatla Weather", "Best Season", "Andhra Pradesh Travel"],
     keyTakeaways: [
       "October through February brings the mildest temperatures for beach walks and daytime temple sightseeing.",
@@ -145,11 +146,12 @@ export const blogPosts: BlogPost[] = [
       "Balance sunrise beach walks, historic temple heritage, and authentic Andhra dining with a calm two-day Bapatla weekend plan.",
     seoDescription:
       "Follow a relaxed 2-day weekend itinerary for Bapatla covering Suryalanka Beach, Bhava Narayana Swamy Temple, Vodarevu Beach, and local dining.",
-    category: "Beaches & Nature",
+    category: "Travel Guides",
     publishedAt: "2026-12-02",
     readingTime: "5 min read",
-    image: "/images/vodarevu-beach-andhra-pradesh.jpg",
-    imageAlt: "Coastal shoreline in Andhra Pradesh ideal for a two-day weekend getaway",
+    image: "/images/blog/weekend-coastal-itinerary-bapatla.jpg",
+    imageAlt:
+      "Traditional wooden fishing boats resting on golden sand along the Bay of Bengal coast in Andhra Pradesh at sunset",
     tags: ["Weekend Itinerary", "Bapatla Trip", "Family Getaway"],
     keyTakeaways: [
       "Standard 12:00 PM check-in and 11:00 AM check-out make two-day weekend pacing effortless.",
@@ -185,7 +187,7 @@ export const blogPosts: BlogPost[] = [
       "Discover the architectural beauty and serene spiritual atmosphere of Bhava Narayana Swamy Temple, one of Bapatla's most revered landmarks.",
     seoDescription:
       "Visitor guide to Bhava Narayana Swamy Temple in Bapatla, Andhra Pradesh—covering temple heritage, respectful dress etiquette, and nearby hotel stays.",
-    category: "Temples & Heritage",
+    category: "Local Attractions",
     publishedAt: "2026-11-28",
     readingTime: "4 min read",
     image: "/images/bhava-narayana-swamy-temple-bapatla.jpg",
@@ -232,11 +234,12 @@ export const blogPosts: BlogPost[] = [
       "Beyond the beaches, Bapatla and its neighbouring towns offer historic shrines, traditional architecture, and warm regional hospitality.",
     seoDescription:
       "Explore Bhava Narayana Swamy Temple and surrounding cultural and spiritual landmarks in the Bapatla region while staying in comfort.",
-    category: "Temples & Heritage",
+    category: "Local Attractions",
     publishedAt: "2026-11-24",
     readingTime: "4 min read",
-    image: "/images/bhava-narayana-swamy-temple-bapatla.jpg",
-    imageAlt: "Carved Dravidian temple tower under clear skies in Andhra Pradesh",
+    image: "/images/blog/temples-cultural-landmarks-bapatla.jpg",
+    imageAlt:
+      "Carved Dravidian granite mandapam corridor illuminated by morning sunlight and traditional brass oil lamps in coastal Andhra",
     tags: ["Cultural Travel", "Bapatla Temples", "Andhra Heritage"],
     keyTakeaways: [
       "Bapatla blends coastal leisure with deeply rooted South Indian temple traditions.",
@@ -267,11 +270,12 @@ export const blogPosts: BlogPost[] = [
       "Visiting Bapatla during auspicious festival dates or family pujas? Here is how to coordinate rooms, parking, and dining smoothly.",
     seoDescription:
       "Practical planning tips for visiting Bapatla during festivals and family temple trips, including early room enquiries and parking convenience.",
-    category: "Temples & Heritage",
+    category: "Events & Culture",
     publishedAt: "2026-11-20",
     readingTime: "3 min read",
-    image: "/images/gmb/exterior-night-lights.jpg",
-    imageAlt: "Pagadala Grand Residency illuminated warmly at night in Bapatla",
+    image: "/images/blog/festival-travel-bapatla-lamps.jpg",
+    imageAlt:
+      "Glowing brass oil lamps arranged beside fresh jasmine and marigold garlands on carved wooden and granite steps for festive temple visits",
     tags: ["Festival Travel", "Family Visits", "Bapatla Hotels"],
     keyTakeaways: [
       "Enquire early via WhatsApp or phone before major festival weekends to secure adjoining rooms.",
@@ -301,7 +305,7 @@ export const blogPosts: BlogPost[] = [
       "Compare our Executive Rooms, Deluxe King Rooms, Suite Rooms, and Luxury King Suites to match your trip style in Bapatla.",
     seoDescription:
       "Compare Executive Rooms, Suite Rooms, Deluxe King Rooms, and Luxury King Suites at Pagadala Grand Residency in Bapatla for solo, business, or family travel.",
-    category: "Stay & Rooms",
+    category: "Stay Experience",
     publishedAt: "2026-11-16",
     readingTime: "4 min read",
     image: "/images/executive-room-pagadala-grand.jpg",
@@ -343,11 +347,12 @@ export const blogPosts: BlogPost[] = [
       "Visiting Bapatla for university meetings, agricultural research, or regional business? Discover what makes AG College Road a practical stay address.",
     seoDescription:
       "Stay near AG College Road in Bapatla at Pagadala Grand Residency with free Wi-Fi, air-conditioned rooms, 24-hour front desk, and free parking.",
-    category: "Stay & Rooms",
+    category: "Stay Experience",
     publishedAt: "2026-11-12",
     readingTime: "4 min read",
-    image: "/images/hero-luxury-room-bapatla.jpg",
-    imageAlt: "Quiet sunlit hotel bedroom suited for business travellers in Bapatla",
+    image: "/images/blog/business-academic-stay-bapatla.jpg",
+    imageAlt:
+      "Sunlit walnut executive work desk with laptop, notebook, and coffee cup inside a serene boutique hotel suite",
     tags: ["Business Stay", "AG College Road", "Bapatla Hotel"],
     keyTakeaways: [
       "Ward No. 20 on AG College Road offers direct convenience for academic and regional business visits.",
@@ -377,7 +382,7 @@ export const blogPosts: BlogPost[] = [
       "Cleanliness, spacious rooms, elevator access, safe parking, and connected family dining—see the essentials families appreciate most in Bapatla.",
     seoDescription:
       "Explore what makes Pagadala Grand Residency a comfortable family-friendly hotel in Bapatla, from spacious suites to parking and on-site dining.",
-    category: "Stay & Rooms",
+    category: "Stay Experience",
     publishedAt: "2026-11-08",
     readingTime: "4 min read",
     image: "/images/suite-room-pagadala-grand.jpg",
@@ -417,11 +422,12 @@ export const blogPosts: BlogPost[] = [
       "Everything you need to know before arriving in Bapatla—standard 12:00 PM check-in, 11:00 AM check-out, ID requirements, and direct WhatsApp enquiries.",
     seoDescription:
       "Check standard 12:00 PM check-in and 11:00 AM check-out timings, direct phone/WhatsApp contacts, and arrival tips for Pagadala Grand Residency, Bapatla.",
-    category: "Stay & Rooms",
+    category: "Stay Experience",
     publishedAt: "2026-11-04",
     readingTime: "3 min read",
-    image: "/images/gmb/lobby-elevator-lounge.jpg",
-    imageAlt: "Clean elevator lobby and waiting lounge at Pagadala Grand Residency",
+    image: "/images/gallery-lobby-lounge.jpg",
+    imageAlt:
+      "Welcoming boutique hotel reception lobby and seating lounge with forest-green armchairs and walnut panelling",
     tags: ["Check-In Guide", "Direct Enquiry", "WhatsApp Booking"],
     keyTakeaways: [
       "Standard Check-in time is 12:00 PM and Check-out time is 11:00 AM.",
@@ -459,8 +465,9 @@ export const blogPosts: BlogPost[] = [
     category: "Food & Dining",
     publishedAt: "2026-10-30",
     readingTime: "4 min read",
-    image: "/images/gmb/dining-bommarillu-starter.jpg",
-    imageAlt: "Plated spicy Andhra starter served with red onions and lime",
+    image: "/images/blog/coastal-andhra-cuisine-bapatla.jpg",
+    imageAlt:
+      "Authentic Coastal Andhra feast with clay pot biryani, spicy prawn roast, sambar, green chutney, and fresh lime on a wooden table",
     tags: ["Andhra Food", "Pot Biryani", "Bapatla Dining"],
     keyTakeaways: [
       "Coastal Andhra cuisine pairs fragrant spice blends with fresh regional ingredients.",
@@ -527,8 +534,9 @@ export const blogPosts: BlogPost[] = [
     category: "Food & Dining",
     publishedAt: "2026-10-21",
     readingTime: "3 min read",
-    image: "/images/gmb/banquet-hall-round-tables.jpg",
-    imageAlt: "Air-conditioned banquet dining setup with round tables at Pagadala Grand Residency",
+    image: "/images/blog/family-group-dining-bapatla.jpg",
+    imageAlt:
+      "Spacious sunlit family restaurant table dressed with copper serving ware, ivory linens, and brass pendant lights",
     tags: ["Group Meals", "Family Gatherings", "Bapatla"],
     keyTakeaways: [
       "Notify the dining or banquet team ahead of time for groups of 12 or more guests.",
@@ -558,7 +566,7 @@ export const blogPosts: BlogPost[] = [
       "Combine an air-conditioned banquet hall, connected catering, ample parking, and guest rooms under one roof for seamless Bapatla celebrations.",
     seoDescription:
       "Host weddings, receptions, and family functions in Bapatla with an AC banquet hall, catering, parking, and guest rooms at Pagadala Grand Residency.",
-    category: "Events & Travel Tips",
+    category: "Events & Culture",
     publishedAt: "2026-10-16",
     readingTime: "4 min read",
     image: "/images/gmb/banquet-hall-wedding-stage.jpg",
@@ -593,11 +601,12 @@ export const blogPosts: BlogPost[] = [
       "Arriving in Bapatla by train or car? Read practical connectivity tips and how to navigate smoothly to AG College Road.",
     seoDescription:
       "Learn how to reach Bapatla, Andhra Pradesh by rail, highway, or regional airport, plus easy arrival tips for Pagadala Grand Residency.",
-    category: "Events & Travel Tips",
+    category: "Travel Guides",
     publishedAt: "2026-10-12",
     readingTime: "4 min read",
-    image: "/images/gmb/exterior-entrance-signage.jpg",
-    imageAlt: "Daytime entrance and signage of Pagadala Grand Residency on AG College Road, Bapatla",
+    image: "/images/blog/how-to-reach-bapatla-travel.jpg",
+    imageAlt:
+      "Scenic tree-lined coastal Andhra Pradesh road winding past coconut palms and green paddy fields toward Bapatla",
     tags: ["How to Reach Bapatla", "Bapatla Railway Station", "Travel Tips"],
     keyTakeaways: [
       "Bapatla sits on the busy Chennai–Vijayawada railway corridor with frequent passenger and express trains.",
@@ -627,7 +636,7 @@ export const blogPosts: BlogPost[] = [
       "Organizing rooms for a wedding party or Bapatla college reunion? Follow this simple checklist to keep check-ins, room mixes, and meals effortless.",
     seoDescription:
       "Checklist for planning group hotel stays for weddings, family reunions, and academic events in Bapatla, Andhra Pradesh.",
-    category: "Events & Travel Tips",
+    category: "Events & Culture",
     publishedAt: "2026-10-08",
     readingTime: "4 min read",
     image: "/images/gmb/room-luxury-suite-sofa.jpg",
@@ -661,11 +670,12 @@ export const blogPosts: BlogPost[] = [
       "Pack smart for Bapatla's mix of sunny coastlines, heritage temples, and relaxing hotel evenings with this practical travel checklist.",
     seoDescription:
       "Use this practical packing checklist for a beach and temple trip to Bapatla, Andhra Pradesh—covering clothing, documents, and coastal essentials.",
-    category: "Events & Travel Tips",
+    category: "Travel Guides",
     publishedAt: "2026-10-03",
     readingTime: "3 min read",
-    image: "/images/gmb/room-deluxe-gold-wall.jpg",
-    imageAlt: "Brightly lit Deluxe King Room interior ready for a relaxing Bapatla stay",
+    image: "/images/blog/packing-checklist-bapatla-trip.jpg",
+    imageAlt:
+      "Coastal weekend travel packing setup with tan leather weekender bag, cotton linen clothes, woven sun hat, silk stole, and travel notebook",
     tags: ["Packing List", "Bapatla Travel", "Beach & Temple"],
     keyTakeaways: [
       "Combine breathable cotton beachwear with modest traditional or smart-casual clothes for temple visits.",

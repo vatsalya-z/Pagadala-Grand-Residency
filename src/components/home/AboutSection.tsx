@@ -33,13 +33,14 @@ export function AboutSection() {
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Exterior Photo */}
           <Reveal className="lg:col-span-5">
-            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-[#E8E1D5] bg-[#FAF8F2] shadow-[0_12px_32px_rgba(9,46,39,0.08)]">
+            <div className="relative aspect-[3/2] w-full overflow-hidden rounded-2xl border border-[#E8E1D5] bg-[#FAF8F2] shadow-[0_12px_32px_rgba(9,46,39,0.08)]">
               <Image
-                src="/images/gmb/exterior-entrance-signage.jpg"
-                alt="Pagadala Grand Residency entrance and Bommarillu Grand Family Restaurant facade in Bapatla, Andhra Pradesh"
+                src="/images/pagadala-grand-entrance-bapatla.jpg"
+                alt="Pagadala Grand Residency main entrance and Bommarillu Grand Family Restaurant signage on AG College Road, Bapatla"
                 fill
+                unoptimized
                 sizes="(max-width: 1024px) 100vw, 42vw"
-                className="object-cover"
+                className="object-cover object-center"
               />
             </div>
           </Reveal>
