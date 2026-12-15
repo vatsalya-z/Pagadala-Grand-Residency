@@ -40,8 +40,8 @@ export default function ContactPage() {
         title="Reach Pagadala Grand Residency"
         description="Get in touch with our front desk for room availability, family bookings, banquet enquiries, or directions in Bapatla."
         breadcrumbLabel="Contact"
-        imageSrc="/images/blog/how-to-reach-bapatla-travel.jpg"
-        imageAlt="Scenic palm-lined road approach toward Bapatla in coastal Andhra Pradesh"
+        imageSrc="/images/contact-front-desk-bapatla.jpg"
+        imageAlt="Welcoming 24-hour hotel reception and front desk at Pagadala Grand Residency, Bapatla"
       />
 
       <section className="bg-[#FAF8F2] py-10 sm:py-16">

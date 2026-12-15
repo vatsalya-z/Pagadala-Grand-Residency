@@ -22,6 +22,12 @@ import {
 import type { LucideIcon } from "lucide-react";
 import type { BlogCategory, BlogPost } from "@/types";
 import { cn } from "@/lib/utils";
+import {
+  DesktopHeroCurveStroke,
+  HeroBotanicalLattice,
+} from "@/components/ui/HeroBotanicalLattice";
+import { MobileHeroBotanicalLeaves } from "@/components/ui/MobileHeroBotanicalLeaves";
+import { MobileHeroCurveImage } from "@/components/ui/MobileHeroCurveImage";
 import { BlogCard } from "./BlogCard";
 
 interface BlogDirectoryProps {
@@ -172,104 +178,95 @@ export function BlogDirectory({ posts }: BlogDirectoryProps) {
       {/* Split-Screen Editorial Hero */}
       <section aria-label="Travel Journal Overview" className="relative">
         <div className="relative overflow-hidden bg-[#092E27] text-[#FAF8F2]">
-          {/* Mobile Background Photo + Forest Green Gradient Overlay */}
-          <div className="absolute inset-0 lg:hidden">
-            <Image
-              src="/images/suryalanka-beach-bapatla.jpg"
-              alt="Sunlit waves along Suryalanka Beach in Bapatla, Andhra Pradesh"
-              fill
-              priority
-              sizes="100vw"
-              className="object-cover object-center"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-b from-[#092E27]/95 via-[#092E27]/80 to-[#092E27]/55"
-            />
-          </div>
-
           {/* Desktop Right Beach Photo with Curved Forest Green Seam */}
           <motion.div
             initial={prefersReducedMotion ? false : { opacity: 0.85, scale: 1.04 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="pointer-events-none absolute inset-y-0 right-0 hidden w-[60%] lg:block"
+            className="pointer-events-none absolute inset-y-0 right-0 z-[1] hidden w-[60%] [--hcw:11rem] xl:[--hcw:14rem] lg:block"
           >
-            <Image
-              src="/images/suryalanka-beach-bapatla.jpg"
-              alt="Sunlit waves along Suryalanka Beach in Bapatla, Andhra Pradesh"
-              fill
-              priority
-              sizes="60vw"
-              className="object-cover object-center"
-            />
             <div
-              aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-r from-[#092E27]/45 via-transparent to-[#071F1B]/25"
-            />
-            {/* Smooth Curved Divider Between Forest Green Panel & Suryalanka Beach */}
-            <svg
-              viewBox="0 0 220 420"
-              preserveAspectRatio="none"
-              aria-hidden="true"
-              className="absolute inset-y-0 left-0 h-full w-44 xl:w-56"
+              className="relative h-full w-full"
+              style={{
+                clipPath:
+                  "polygon(100% 0%, 100% 100%, calc(var(--hcw) * 0.0818) 100%, calc(var(--hcw) * 0.1366) 86.96%, calc(var(--hcw) * 0.1990) 73.83%, calc(var(--hcw) * 0.2693) 60.72%, calc(var(--hcw) * 0.3477) 47.77%, calc(var(--hcw) * 0.4347) 35.09%, calc(var(--hcw) * 0.5305) 22.82%, calc(var(--hcw) * 0.6355) 11.08%, calc(var(--hcw) * 0.7500) 0%)",
+              }}
             >
-              <path
-                d="M0,0 L165,0 C95,120 48,275 18,420 L0,420 Z"
-                fill="#092E27"
+              <Image
+                src="/images/suryalanka-beach-bapatla.jpg"
+                alt="Sunlit waves along Suryalanka Beach in Bapatla, Andhra Pradesh"
+                fill
+                priority
+                sizes="60vw"
+                className="object-cover object-center"
               />
-              <path
-                d="M165,0 C95,120 48,275 18,420"
-                fill="none"
-                stroke="#C6A15B"
-                strokeOpacity="0.6"
-                strokeWidth="2"
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 bg-gradient-to-r from-[#051B16]/24 via-transparent to-[#071F1B]/14"
               />
-            </svg>
+            </div>
+            {/* Smooth Curved Divider Between Forest Green Panel & Suryalanka Beach */}
+            <DesktopHeroCurveStroke heightViewBox={420} />
           </motion.div>
 
-          {/* Subtle Decorative Leaf Motif Top-Left */}
-          <svg
-            width="160"
-            height="160"
-            viewBox="0 0 160 160"
-            fill="none"
-            aria-hidden="true"
-            className="pointer-events-none absolute -top-6 -left-6 text-[#C6A15B]/15"
-          >
-            <path
-              d="M16 144C52 96 84 68 140 52"
-              stroke="currentColor"
-              strokeWidth="1.2"
-            />
-            <circle cx="80" cy="84" r="38" stroke="currentColor" strokeWidth="1" />
-          </svg>
+          {/* Classic Indian Botanical-Lattice Pattern + Subtle Champagne-Gold Curved Accents */}
+          <HeroBotanicalLattice />
+
+          {/* Mobile Top-Right Botanical Leaves matching Reference */}
+          <MobileHeroBotanicalLeaves />
 
           {/* Hero Foreground Copy */}
-          <div className="relative z-10 mx-auto max-w-7xl px-4 pt-9 pb-14 sm:px-6 sm:pt-12 sm:pb-16 lg:px-8 lg:py-14 xl:py-16">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 pt-7 pb-3 sm:px-6 sm:pt-9 sm:pb-4 lg:px-8 lg:py-14 xl:py-16">
             <div className="max-w-xl">
               <motion.div
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+                className="mb-2.5 flex items-center gap-3"
+              >
+                <span className="h-px w-7 bg-[#C6A15B]" aria-hidden="true" />
+                <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
+                  Our Blog
+                </span>
+                <span
+                  className="h-px w-7 bg-[#C6A15B] lg:hidden"
+                  aria-hidden="true"
+                />
+              </motion.div>
+
+              <motion.h1
                 initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                transition={{
+                  duration: 0.45,
+                  delay: 0.06,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+                className="font-serif text-[clamp(2.1rem,9vw,2.85rem)] font-semibold leading-[1.08] tracking-tight text-[#FAF8F2] lg:text-[46px] lg:leading-[1.12]"
               >
-                <div className="mb-2.5 flex items-center gap-3">
-                  <span className="h-px w-7 bg-[#C6A15B]" aria-hidden="true" />
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
-                    Our Blog
-                  </span>
-                </div>
+                Bapatla Travel &amp; Hospitality Guides
+              </motion.h1>
 
-                <h1 className="font-serif text-3xl font-semibold leading-[1.12] tracking-tight text-[#FAF8F2] sm:text-4xl lg:text-[46px]">
-                  Bapatla Travel &amp; Hospitality Guides
-                </h1>
+              {/* Short Gold Accent Divider on Mobile Matching Reference */}
+              <span
+                aria-hidden="true"
+                className="mt-3.5 block h-[1.5px] w-8 bg-[#C6A15B] lg:hidden"
+              />
 
-                <p className="mt-3 max-w-lg text-sm leading-relaxed text-[#F5F0E5]/90 sm:text-base">
-                  Curated travel guides to Bapatla&apos;s beaches, temples,
-                  local attractions, food, events and comfortable stays at
-                  Pagadala Grand Residency.
-                </p>
-              </motion.div>
+              <motion.p
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{
+                  duration: 0.42,
+                  delay: 0.12,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+                className="mt-3 max-w-lg text-sm leading-relaxed text-[#F5F0E5]/90 sm:text-base"
+              >
+                Curated travel guides to Bapatla&apos;s beaches, temples,
+                local attractions, food, events and comfortable stays at
+                Pagadala Grand Residency.
+              </motion.p>
 
               <motion.nav
                 aria-label="Breadcrumb"
@@ -277,10 +274,10 @@ export function BlogDirectory({ posts }: BlogDirectoryProps) {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
                   duration: 0.4,
-                  delay: 0.08,
+                  delay: 0.18,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="mt-6"
+                className="mt-5 sm:mt-6"
               >
                 <ol className="inline-flex items-center gap-2 rounded-full border border-[#C6A15B]/35 bg-[#071F1B]/85 px-3.5 py-1.5 text-xs text-[#F5F0E5]/85 backdrop-blur-xs">
                   <li>
@@ -302,6 +299,12 @@ export function BlogDirectory({ posts }: BlogDirectoryProps) {
               </motion.nav>
             </div>
           </div>
+
+          {/* Mobile Suryalanka Beach Photo Stacked Cleanly Below Copy with Curved Gold Seam */}
+          <MobileHeroCurveImage
+            src="/images/suryalanka-beach-bapatla.jpg"
+            alt="Sunlit waves along Suryalanka Beach in Bapatla, Andhra Pradesh"
+          />
         </div>
 
         {/* Floating Search Bar Near Hero Bottom Edge */}

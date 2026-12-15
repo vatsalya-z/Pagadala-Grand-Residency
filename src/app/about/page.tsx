@@ -35,8 +35,6 @@ export default function AboutPage() {
         title="A Trusted Hotel in the Heart of Bapatla"
         description="A 3-star hotel offering comfortable air-conditioned rooms, on-site family dining, banquet facilities, and warm hospitality."
         breadcrumbLabel="About"
-        imageSrc="/images/pagadala-grand-exterior-residency.jpg"
-        imageAlt="Pagadala Grand Residency five-storey hotel exterior on AG College Road, Bapatla"
       />
 
       <section className="bg-[#FAF8F2] py-10 sm:py-16">

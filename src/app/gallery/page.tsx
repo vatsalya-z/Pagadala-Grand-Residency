@@ -22,8 +22,6 @@ export default function GalleryPage() {
         title="A Glimpse of Our Residency"
         description="Explore photographs of our guest rooms, suites, building exterior, elevator lounge, and banquet & dining spaces in Bapatla."
         breadcrumbLabel="Gallery"
-        imageSrc="/images/gallery-lobby-lounge.jpg"
-        imageAlt="Warm boutique hospitality lobby lounge with forest-green seating and walnut panelling"
       />
 
       <section className="bg-[#FAF8F2] py-10 sm:py-16">
