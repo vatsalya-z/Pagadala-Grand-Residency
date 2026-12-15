@@ -1,0 +1,172 @@
+import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowRight,
+  BedDouble,
+  Clock,
+  HeartHandshake,
+  MapPin,
+  Star,
+  Utensils,
+} from "lucide-react";
+import { businessConfig } from "@/config/business";
+import { attractionsData } from "@/data/attractions";
+import { AttractionCard } from "@/components/ui/AttractionCard";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { FinalCTA } from "@/components/home/FinalCTA";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const metadata = createPageMetadata({
+  title: "About Us | Pagadala Grand Residency, Bapatla",
+  description:
+    "Learn about Pagadala Grand Residency, a 3-star hotel in Bapatla, Andhra Pradesh offering clean rooms, Bommarillu Grand Family Restaurant, banquet hall, and convenient access to Suryalanka Beach.",
+  path: "/about",
+});
+
+export default function AboutPage() {
+  return (
+    <>
+      <section className="bg-[#092E27] py-12 text-[#FAF8F2] sm:py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            as="h1"
+            label="About Our Residency"
+            title="A Trusted Hotel in the Heart of Bapatla"
+            description="A 3-star hotel offering comfortable air-conditioned rooms, on-site family dining, banquet facilities, and warm hospitality."
+            align="left"
+            theme="dark"
+          />
+        </div>
+      </section>
+
+      <section className="bg-[#FAF8F2] py-10 sm:py-16">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+          <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-[#E8E1D5] lg:col-span-6">
+            <Image
+              src="/images/gmb/exterior-entrance-signage.jpg"
+              alt="Pagadala Grand Residency exterior and entrance in Bapatla, Andhra Pradesh"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover"
+            />
+          </div>
+
+          <div className="space-y-5 lg:col-span-6">
+            <div className="flex flex-wrap items-center gap-3 text-xs font-medium text-[#092E27]">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#C6A15B]/50 bg-[#F5F0E5] px-3 py-1">
+                <Star
+                  className="h-3.5 w-3.5 fill-[#C6A15B] text-[#C6A15B]"
+                  aria-hidden="true"
+                />
+                <span>
+                  {businessConfig.googleProfile.rating} / 5 (
+                  {businessConfig.googleProfile.reviewCount} Google Reviews)
+                </span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E8E1D5] bg-white px-3 py-1 text-[#5E5C54]">
+                <Clock
+                  className="h-3.5 w-3.5 text-[#7E6028]"
+                  aria-hidden="true"
+                />
+                <span>
+                  Check-in {businessConfig.checkInTime} &middot; Check-out{" "}
+                  {businessConfig.checkOutTime}
+                </span>
+              </span>
+            </div>
+
+            <h2 className="font-serif text-2xl font-semibold text-[#20231F] sm:text-3xl">
+              Warm Hospitality on AG College Road
+            </h2>
+            <p className="text-sm leading-relaxed text-[#5E5C54] sm:text-base">
+              Pagadala Grand Residency is located at {businessConfig.address.full}.
+              Designed for families, business visitors, and coastal travellers,
+              the property pairs neat, spacious air-conditioned rooms with
+              connected dining at Bommarillu Grand Family Restaurant, a banquet
+              and function hall, elevator access, and ample on-site parking.
+            </p>
+
+            <div className="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-4">
+              <div className="rounded-xl border border-[#E8E1D5] bg-white p-3.5">
+                <BedDouble
+                  className="h-5 w-5 text-[#7E6028]"
+                  aria-hidden="true"
+                />
+                <p className="mt-2 text-xs sm:text-sm font-semibold text-[#20231F]">
+                  Spacious Rooms
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#E8E1D5] bg-white p-3.5">
+                <Utensils
+                  className="h-5 w-5 text-[#7E6028]"
+                  aria-hidden="true"
+                />
+                <p className="mt-2 text-xs sm:text-sm font-semibold text-[#20231F]">
+                  On-Site Dining
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#E8E1D5] bg-white p-3.5">
+                <MapPin
+                  className="h-5 w-5 text-[#7E6028]"
+                  aria-hidden="true"
+                />
+                <p className="mt-2 text-xs sm:text-sm font-semibold text-[#20231F]">
+                  Prime Location
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#E8E1D5] bg-white p-3.5">
+                <HeartHandshake
+                  className="h-5 w-5 text-[#7E6028]"
+                  aria-hidden="true"
+                />
+                <p className="mt-2 text-xs sm:text-sm font-semibold text-[#20231F]">
+                  24h Front Desk
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-3 pt-2">
+              <Link
+                href="/rooms"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#092E27] px-5 py-2.5 text-sm font-medium text-[#FAF8F2] transition-colors hover:bg-[#123D34]"
+              >
+                <span>Explore Our Rooms</span>
+                <ArrowRight
+                  className="h-4 w-4 text-[#C6A15B]"
+                  aria-hidden="true"
+                />
+              </Link>
+              <Link
+                href="/gallery"
+                className="inline-flex min-h-[44px] items-center rounded-lg border border-[#E8E1D5] bg-white px-5 py-2.5 text-sm font-medium text-[#20231F] transition-colors hover:border-[#092E27]"
+              >
+                View Photo Gallery
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="nearby-attractions"
+        className="scroll-mt-36 border-t border-[#E8E1D5] bg-[#F5F0E5]/70 py-12 sm:py-16"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            label="Explore Bapatla"
+            title="Nearby Attractions"
+            description="Popular beaches and cultural landmarks around Bapatla, Andhra Pradesh."
+            align="center"
+          />
+          <div className="mt-8 grid grid-cols-1 gap-5 sm:mt-10 sm:grid-cols-3 sm:gap-6">
+            {attractionsData.map((attraction) => (
+              <AttractionCard key={attraction.id} attraction={attraction} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <FinalCTA />
+    </>
+  );
+}

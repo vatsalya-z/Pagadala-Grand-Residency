@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --color-forest-deep: #092E27;
+  --color-forest-dark: #071F1B;
+  --color-forest-secondary: #123D34;
+  --color-ivory: #F5F0E5;
+  --color-cream: #FAF8F2;
+  --color-white: #FFFFFF;
+  --color-gold: #C6A15B;
+  --color-gold-muted: #A98542;
+  --color-text-primary: #20231F;
+  --color-text-secondary: #5E5C54;
+  --color-border-warm: #E8E1D5;
+}
+
+@theme inline {
+  --color-forest-deep: var(--color-forest-deep);
+  --color-forest-dark: var(--color-forest-dark);
+  --color-forest-secondary: var(--color-forest-secondary);
+  --color-ivory: var(--color-ivory);
+  --color-cream: var(--color-cream);
+  --color-white: var(--color-white);
+  --color-gold: var(--color-gold);
+  --color-gold-muted: var(--color-gold-muted);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-border-warm: var(--color-border-warm);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
