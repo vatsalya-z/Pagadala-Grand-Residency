@@ -12,6 +12,7 @@ import {
   X,
 } from "lucide-react";
 import { businessConfig } from "@/config/business";
+import { trackBookingEnquiry } from "@/lib/analytics";
 import { addDaysIsoDate, getTodayIsoDate } from "@/lib/utils";
 import { buildEnquiryMessage, buildWhatsAppUrl } from "@/lib/whatsapp";
 
@@ -67,6 +68,13 @@ export function BookingBar() {
 
     const message = buildEnquiryMessage({ checkIn, checkOut, guests });
     const whatsappUrl = buildWhatsAppUrl(message);
+
+    trackBookingEnquiry({
+      checkIn,
+      checkOut,
+      guests: Number.parseInt(guests, 10) || 2,
+      source: "floating_booking_bar",
+    });
 
     if (whatsappUrl) {
       window.open(whatsappUrl, "_blank", "noopener,noreferrer");

@@ -5,17 +5,34 @@ import { GalleryGrid } from "@/components/ui/GalleryGrid";
 import { PageHero } from "@/components/ui/PageHero";
 import { FinalCTA } from "@/components/home/FinalCTA";
 import { createPageMetadata } from "@/lib/metadata";
+import { getGalleryPageJsonLd } from "@/lib/structured-data";
 
 export const metadata = createPageMetadata({
   title: "Gallery | Pagadala Grand Residency, Bapatla",
   description:
     "View real photographs of rooms, suites, building exterior, lobby, banquet hall, and dining at Pagadala Grand Residency in Bapatla, Andhra Pradesh.",
   path: "/gallery",
+  ogImage: "/images/gmb/room-luxury-suite-sofa.jpg",
+  ogImageAlt:
+    "Luxury King Suite interior at Pagadala Grand Residency, Bapatla",
+  keywords: [
+    "Pagadala Grand Residency photos",
+    "Bapatla hotel gallery",
+    "Pagadala Grand rooms photos",
+    "Bommarillu banquet hall photos",
+  ],
 });
 
 export default function GalleryPage() {
+  const jsonLd = getGalleryPageJsonLd(galleryImages);
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
       <PageHero
         ariaLabel="Residency Photo Gallery Overview"
         label="Gallery"

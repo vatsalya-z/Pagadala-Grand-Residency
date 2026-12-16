@@ -15,8 +15,18 @@ import { getHomepageJsonLd } from "@/lib/structured-data";
 export const metadata = createPageMetadata({
   title: "Pagadala Grand Residency | Hotel in Bapatla, Andhra Pradesh",
   description:
-    "Discover Pagadala Grand Residency in Bapatla, Andhra Pradesh. Explore comfortable accommodation, hotel facilities and convenient access to nearby attractions.",
+    "Discover Pagadala Grand Residency on AG College Road, Bapatla. Comfortable AC rooms, Bommarillu dining, AC banquet hall, and easy access to Suryalanka Beach.",
   path: "/",
+  ogImage: "/images/hero-luxury-room-bapatla.jpg",
+  ogImageAlt:
+    "Guest bedroom with white linens and forest green accents at Pagadala Grand Residency, Bapatla",
+  keywords: [
+    "Pagadala Grand Residency",
+    "hotel in Bapatla",
+    "hotels near Suryalanka Beach",
+    "AG College Road Bapatla hotel",
+    "3-star hotel Bapatla Andhra Pradesh",
+  ],
 });
 
 export default function HomePage() {

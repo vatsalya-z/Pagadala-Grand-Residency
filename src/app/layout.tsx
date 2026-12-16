@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { FloatingContactButtons } from "@/components/layout/FloatingContactButtons";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
@@ -47,6 +48,7 @@ export default function RootLayout({
           Skip to main content
         </a>
 
+        <GoogleAnalytics />
         <MotionProvider>
           <TopBar />
           <Header />

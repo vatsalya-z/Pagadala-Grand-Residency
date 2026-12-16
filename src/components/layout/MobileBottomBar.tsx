@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { businessConfig } from "@/config/business";
+import { trackBookingEnquiry, trackContactClick } from "@/lib/analytics";
 import { addDaysIsoDate, getTodayIsoDate } from "@/lib/utils";
 import {
   buildEnquiryMessage,
@@ -82,6 +83,12 @@ export function MobileBottomBar() {
 
     const message = buildEnquiryMessage({ checkIn, checkOut, guests });
     const targetUrl = buildWhatsAppUrl(message);
+    trackBookingEnquiry({
+      checkIn,
+      checkOut,
+      guests: Number.parseInt(guests, 10) || 2,
+      source: "mobile_bottom_bar_drawer",
+    });
     if (targetUrl) {
       window.open(targetUrl, "_blank", "noopener,noreferrer");
     }
@@ -314,6 +321,13 @@ export function MobileBottomBar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Enquire on WhatsApp"
+                onClick={() =>
+                  trackContactClick({
+                    method: "whatsapp",
+                    location: "mobile_bottom_bar",
+                    label: "Mobile Center WhatsApp",
+                  })
+                }
                 className="group flex flex-col items-center gap-1"
               >
                 <span className="-mt-7 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white ring-4 ring-[#FFFFFF] shadow-[0_8px_22px_rgba(37,211,102,0.45)] transition-transform duration-200 group-active:scale-95">
@@ -344,6 +358,13 @@ export function MobileBottomBar() {
             <a
               href={phoneHref}
               aria-label={`Call ${businessConfig.contact.phoneDisplay ?? "Front Desk"}`}
+              onClick={() =>
+                trackContactClick({
+                  method: "phone",
+                  location: "mobile_bottom_bar",
+                  label: "Mobile Bottom Call",
+                })
+              }
               className="flex min-h-[46px] flex-col items-center justify-center gap-1 rounded-xl px-2 py-1 text-[#092E27] transition-colors active:bg-[#F5F0E5]"
             >
               <Phone className="h-5 w-5 text-[#092E27]" aria-hidden="true" />

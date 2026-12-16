@@ -7,6 +7,7 @@ import { Menu, Phone, X } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { businessConfig } from "@/config/business";
 import { mainNavigation } from "@/config/navigation";
+import { trackContactClick } from "@/lib/analytics";
 import { buildEnquiryMessage, buildPhoneHref, buildWhatsAppUrl } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 import { BrandLogo } from "./BrandLogo";
@@ -83,6 +84,13 @@ export function Header() {
           {phoneHref && phoneDisplay ? (
             <a
               href={phoneHref}
+              onClick={() =>
+                trackContactClick({
+                  method: "phone",
+                  location: "header_nav",
+                  label: "Header Phone CTA",
+                })
+              }
               className="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-[#E8E1D5] bg-white px-4 py-2 text-xs xl:text-sm font-medium text-[#20231F] transition-colors hover:border-[#C6A15B] hover:text-[#092E27]"
             >
               <Phone className="h-3.5 w-3.5 text-[#092E27]" aria-hidden="true" />
@@ -103,6 +111,13 @@ export function Header() {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() =>
+                trackContactClick({
+                  method: "whatsapp",
+                  location: "header_nav",
+                  label: "Header Enquire Now",
+                })
+              }
               className="inline-flex min-h-[40px] items-center gap-2 rounded-full bg-[#092E27] px-5 py-2 text-xs xl:text-sm font-medium text-[#FAF8F2] shadow-sm transition-colors hover:bg-[#123D34]"
             >
               <FaWhatsapp

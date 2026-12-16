@@ -2,6 +2,7 @@ import { galleryImages } from "@/data/gallery";
 import { roomsFaqs } from "@/data/faqs";
 import { roomsData } from "@/data/rooms";
 import { FinalCTA } from "@/components/home/FinalCTA";
+import { RoomsComparisonTable } from "@/components/rooms/RoomsComparisonTable";
 import { RoomsDirectory } from "@/components/rooms/RoomsDirectory";
 import { RoomsGallerySection } from "@/components/rooms/RoomsGallerySection";
 import { RoomsHero } from "@/components/rooms/RoomsHero";
@@ -14,6 +15,17 @@ export const metadata = createPageMetadata({
   description:
     "Explore Executive Rooms, Suites, Deluxe King Rooms and Luxury King Suites at Pagadala Grand Residency in Bapatla, Andhra Pradesh.",
   path: "/rooms",
+  ogImage: "/images/executive-room-pagadala-grand.jpg",
+  ogImageAlt:
+    "Executive Room interior with crisp white linens at Pagadala Grand Residency, Bapatla",
+  keywords: [
+    "rooms at Pagadala Grand Residency",
+    "Executive Room Bapatla",
+    "Suite Room Bapatla",
+    "Deluxe King Room Bapatla",
+    "Luxury King Suite Bapatla",
+    "AC hotel rooms Bapatla",
+  ],
 });
 
 export default function RoomsPage() {
@@ -30,6 +42,7 @@ export default function RoomsPage() {
       />
       <RoomsHero />
       <RoomsDirectory rooms={roomsData} />
+      <RoomsComparisonTable rooms={roomsData} />
       <RoomsGallerySection images={roomGalleryImages} />
       <FaqSection
         faqs={roomsFaqs}

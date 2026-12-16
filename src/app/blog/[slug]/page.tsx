@@ -58,6 +58,12 @@ export async function generateMetadata({
     description: post.seoDescription,
     path: `/blog/${post.slug}`,
     ogImage: post.image,
+    ogImageAlt: post.imageAlt,
+    type: "article",
+    publishedTime: post.publishedAt,
+    section: post.category,
+    tags: post.tags,
+    keywords: post.tags,
   });
 }
 

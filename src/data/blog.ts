@@ -342,7 +342,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "business-travel-stay-near-ag-college-road-bapatla",
     title: "Comfortable Business & Academic Stays Near AG College Road, Bapatla",
-    seoTitle: "Business Hotel Near AG College Road Bapatla | Pagadala Grand Residency",
+    seoTitle: "Business Stay Near AG College Road | Pagadala Grand Bapatla",
     excerpt:
       "Visiting Bapatla for university meetings, agricultural research, or regional business? Discover what makes AG College Road a practical stay address.",
     seoDescription:
@@ -713,14 +713,23 @@ export function getRelatedBlogPosts(
   category: BlogCategory,
   limit = 3
 ): BlogPost[] {
-  const sameCategory = blogPosts.filter(
-    (post) => post.slug !== currentSlug && post.category === category
+  const sameCategoryPool = blogPosts.filter((post) => post.category === category);
+  const currentIdx = sameCategoryPool.findIndex(
+    (post) => post.slug === currentSlug
   );
-  if (sameCategory.length >= limit) {
-    return sameCategory.slice(0, limit);
+  const rotatedSameCategory =
+    currentIdx >= 0
+      ? [
+          ...sameCategoryPool.slice(currentIdx + 1),
+          ...sameCategoryPool.slice(0, currentIdx),
+        ]
+      : sameCategoryPool.filter((post) => post.slug !== currentSlug);
+
+  if (rotatedSameCategory.length >= limit) {
+    return rotatedSameCategory.slice(0, limit);
   }
   const remaining = blogPosts.filter(
     (post) => post.slug !== currentSlug && post.category !== category
   );
-  return [...sameCategory, ...remaining].slice(0, limit);
+  return [...rotatedSameCategory, ...remaining].slice(0, limit);
 }

@@ -17,6 +17,14 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      {
+        source: "/:key([a-fA-F0-9-]{8,128}).txt",
+        destination: "/api/indexnow/key?key=:key",
+      },
+    ];
+  },
 };
 
 export default nextConfig;

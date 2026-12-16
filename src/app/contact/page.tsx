@@ -18,12 +18,22 @@ import {
   buildWhatsAppUrl,
 } from "@/lib/whatsapp";
 import { createPageMetadata } from "@/lib/metadata";
+import { getContactPageJsonLd } from "@/lib/structured-data";
 
 export const metadata = createPageMetadata({
   title: "Contact & Location | Pagadala Grand Residency, Bapatla",
   description:
     "Contact Pagadala Grand Residency at +91 85218 06846 or visit us at Ward No. 20, 12-4-4, AG College Road, Maddiboinavaripalem, Bapatla, Andhra Pradesh 522101.",
   path: "/contact",
+  ogImage: "/images/contact-front-desk-bapatla.jpg",
+  ogImageAlt:
+    "24-hour reception and front desk at Pagadala Grand Residency in Bapatla",
+  keywords: [
+    "Pagadala Grand Residency contact number",
+    "Pagadala Grand Residency Bapatla address",
+    "hotel near AG College Road Bapatla",
+    "Bapatla hotel booking phone",
+  ],
 });
 
 export default function ContactPage() {
@@ -31,9 +41,14 @@ export default function ContactPage() {
     businessConfig;
   const phoneHref = buildPhoneHref();
   const whatsappHref = buildWhatsAppUrl(buildEnquiryMessage({}));
+  const jsonLd = getContactPageJsonLd();
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <PageHero
         ariaLabel="Contact Pagadala Grand Residency"
         label="Contact Us"
@@ -190,6 +205,16 @@ export default function ContactPage() {
                   aria-hidden="true"
                 />
               </a>
+
+              <div className="pt-2 text-center text-xs text-[#5E5C54]">
+                Arriving by train or road?{" "}
+                <Link
+                  href="/blog/how-to-reach-bapatla-by-train-road-and-air"
+                  className="font-semibold text-[#092E27] underline-offset-4 hover:underline"
+                >
+                  Read our Bapatla arrival guide
+                </Link>
+              </div>
             </div>
           </div>
 

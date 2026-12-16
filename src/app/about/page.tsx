@@ -18,17 +18,34 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FinalCTA } from "@/components/home/FinalCTA";
 import { createPageMetadata } from "@/lib/metadata";
+import { getAboutPageJsonLd } from "@/lib/structured-data";
 
 export const metadata = createPageMetadata({
   title: "About Us | Pagadala Grand Residency, Bapatla",
   description:
-    "Learn about Pagadala Grand Residency, a 3-star hotel in Bapatla, Andhra Pradesh offering clean rooms, Bommarillu Grand Family Restaurant, banquet hall, and convenient access to Suryalanka Beach.",
+    "Learn about Pagadala Grand Residency, a 3-star hotel on AG College Road, Bapatla with clean AC rooms, Bommarillu family dining, and an AC banquet hall.",
   path: "/about",
+  ogImage: "/images/pagadala-grand-entrance-bapatla.jpg",
+  ogImageAlt:
+    "Main entrance and signage of Pagadala Grand Residency and Bommarillu Grand Family Restaurant in Bapatla",
+  keywords: [
+    "About Pagadala Grand Residency",
+    "3-star hotel Bapatla",
+    "Bommarillu Grand Family Restaurant",
+    "banquet hall Bapatla",
+    "AG College Road Bapatla hotel",
+  ],
 });
 
 export default function AboutPage() {
+  const jsonLd = getAboutPageJsonLd();
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <PageHero
         ariaLabel="About Pagadala Grand Residency"
         label="About Our Residency"
@@ -144,6 +161,66 @@ export default function AboutPage() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Property Quick Facts (Entity Consistency Summary) */}
+      <section
+        aria-label="Property Quick Facts"
+        className="border-t border-[#E8E1D5] bg-[#FFFFFF] py-10 sm:py-14"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <SectionHeading
+              label="Property Overview"
+              title="Pagadala Grand Residency at a Glance"
+              align="left"
+            />
+            <div className="flex flex-wrap gap-4 text-xs font-semibold uppercase tracking-wider text-[#092E27]">
+              <Link href="/blog" className="hover:text-[#7E6028]">
+                Bapatla Travel Guides &rarr;
+              </Link>
+              <Link href="/contact" className="hover:text-[#7E6028]">
+                Direct Enquiries &rarr;
+              </Link>
+            </div>
+          </div>
+
+          <dl className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="rounded-xl border border-[#E8E1D5] bg-[#FAF8F2] p-4">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#7E6028]">
+                Property Category
+              </dt>
+              <dd className="mt-1 text-sm font-semibold text-[#20231F]">
+                {businessConfig.starClass} &middot; Bapatla
+              </dd>
+            </div>
+            <div className="rounded-xl border border-[#E8E1D5] bg-[#FAF8F2] p-4">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#7E6028]">
+                Address &amp; Landmark
+              </dt>
+              <dd className="mt-1 text-sm text-[#5E5C54]">
+                {businessConfig.address.short}
+              </dd>
+            </div>
+            <div className="rounded-xl border border-[#E8E1D5] bg-[#FAF8F2] p-4">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#7E6028]">
+                Dining &amp; Events
+              </dt>
+              <dd className="mt-1 text-sm text-[#5E5C54]">
+                Bommarillu Grand Family Restaurant &amp; AC Banquet Hall
+              </dd>
+            </div>
+            <div className="rounded-xl border border-[#E8E1D5] bg-[#FAF8F2] p-4">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#7E6028]">
+                Front Desk &amp; Timings
+              </dt>
+              <dd className="mt-1 text-sm text-[#5E5C54]">
+                24-Hour Front Desk &middot; In {businessConfig.checkInTime} /
+                Out {businessConfig.checkOutTime}
+              </dd>
+            </div>
+          </dl>
         </div>
       </section>
 

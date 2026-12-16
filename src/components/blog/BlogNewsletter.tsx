@@ -4,6 +4,7 @@ import { type FormEvent, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { AlertCircle, Bell, CheckCircle2 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+import { trackNewsletterSubmit } from "@/lib/analytics";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -32,6 +33,7 @@ export function BlogNewsletter() {
     }
 
     if (!endpoint) {
+      trackNewsletterSubmit({ status: "unconfigured" });
       setStatus("unconfigured");
       setFeedback(
         "Email newsletter delivery is not connected yet. Message our front desk on WhatsApp anytime for seasonal Bapatla stay and travel updates."
@@ -53,12 +55,14 @@ export function BlogNewsletter() {
         throw new Error("Subscription request failed");
       }
 
+      trackNewsletterSubmit({ status: "subscribed" });
       setStatus("subscribed");
       setFeedback(
         "Thank you. You are subscribed to seasonal Bapatla travel and stay guides."
       );
       setEmail("");
     } catch {
+      trackNewsletterSubmit({ status: "error" });
       setStatus("error");
       setFeedback(
         "We could not complete your request right now. Please try again later."

@@ -30,6 +30,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 import type { RoomItem } from "@/types";
 import { businessConfig } from "@/config/business";
+import { trackContactClick, trackRoomView } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 import {
   buildEnquiryMessage,
@@ -181,7 +182,10 @@ export function RoomShowcaseCard({ room }: RoomShowcaseCardProps) {
 
               <button
                 type="button"
-                onClick={() => setLightboxOpen(true)}
+                onClick={() => {
+                  setLightboxOpen(true);
+                  trackRoomView({ roomId: room.id, roomName: room.name });
+                }}
                 aria-label={`Open fullscreen gallery for ${room.name}`}
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#FAF8F2]/25 bg-[#071F1B]/75 text-[#FAF8F2] backdrop-blur-xs transition-colors hover:border-[#C6A15B] hover:bg-[#092E27] hover:text-[#C6A15B] cursor-pointer"
               >
@@ -214,7 +218,10 @@ export function RoomShowcaseCard({ room }: RoomShowcaseCardProps) {
             {/* Active Caption */}
             <button
               type="button"
-              onClick={() => setLightboxOpen(true)}
+              onClick={() => {
+                setLightboxOpen(true);
+                trackRoomView({ roomId: room.id, roomName: room.name });
+              }}
               className="absolute bottom-3 left-3 max-w-[80%] truncate rounded-full bg-[#071F1B]/80 px-3 py-1 text-[11px] font-medium text-[#FAF8F2] backdrop-blur-xs transition-colors hover:text-[#C6A15B] cursor-pointer"
             >
               {activePhoto.caption}
@@ -324,6 +331,13 @@ export function RoomShowcaseCard({ room }: RoomShowcaseCardProps) {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() =>
+                  trackContactClick({
+                    method: "whatsapp",
+                    location: "room_showcase_card",
+                    label: room.name,
+                  })
+                }
                 className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#092E27] px-5 py-2.5 text-sm font-medium text-[#FAF8F2] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#123D34] active:scale-[0.98]"
               >
                 <FaWhatsapp
@@ -337,6 +351,13 @@ export function RoomShowcaseCard({ room }: RoomShowcaseCardProps) {
             {phoneHref && (
               <a
                 href={phoneHref}
+                onClick={() =>
+                  trackContactClick({
+                    method: "phone",
+                    location: "room_showcase_card",
+                    label: room.name,
+                  })
+                }
                 className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-[#C6A15B]/70 bg-[#FAF8F2] px-5 py-2.5 text-sm font-medium text-[#20231F] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#092E27] hover:bg-[#F5F0E5] active:scale-[0.98]"
               >
                 <Phone className="h-4 w-4 text-[#092E27]" aria-hidden="true" />
