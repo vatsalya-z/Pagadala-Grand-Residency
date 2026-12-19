@@ -23,7 +23,7 @@ import { getContactPageJsonLd } from "@/lib/structured-data";
 export const metadata = createPageMetadata({
   title: "Contact & Location | Pagadala Grand Residency, Bapatla",
   description:
-    "Contact Pagadala Grand Residency at +91 85218 06846 or visit us at Ward No. 20, 12-4-4, AG College Road, Maddiboinavaripalem, Bapatla, Andhra Pradesh 522101.",
+    "Contact Pagadala Grand Residency at +91 96944 69380 or visit us at Ward No. 20, 12-4-4, AG College Road, Maddiboinavaripalem, Bapatla, Andhra Pradesh 522101.",
   path: "/contact",
   ogImage: "/images/contact-front-desk-bapatla.jpg",
   ogImageAlt:

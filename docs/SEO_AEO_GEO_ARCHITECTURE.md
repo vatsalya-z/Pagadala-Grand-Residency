@@ -2,7 +2,7 @@
 
 **Canonical Domain:** `https://pagadalagrand.in/`  
 **Location:** Ward No. 20, 12-4-4, AG College Road, Maddiboinavaripalem, Bapatla, Andhra Pradesh 522101, India  
-**Verified Phone / WhatsApp:** `+91 85218 06846`
+**Verified Phone / WhatsApp:** `+91 96944 69380`
 
 > **Metric Policy Notice:** Search volumes, keyword difficulty scores, and impression forecasts are intentionally omitted rather than estimated or fabricated. Validate actual search demand and click performance in Google Search Console and Google Keyword Planner once live traffic data accumulates.
 
@@ -16,7 +16,7 @@
 | `/rooms` | rooms in Pagadala Grand Residency Bapatla | Executive Room Bapatla, Suite Room Bapatla, Deluxe King Room Bapatla, Luxury King Suite Bapatla | Commercial Investigation | Pair verified 4-room showcase cards with the AEO Room Comparison Matrix (`Executive Room`, `Suite Room`, `Deluxe King Room`, `Luxury King Suite`) and room-specific FAQs. |
 | `/about` | about Pagadala Grand Residency Bapatla | 3-star hotel in Bapatla, Bommarillu Grand Family Restaurant Bapatla, AC banquet hall Bapatla | Informational / Brand Trust | Present concise AEO Property Quick Facts `<dl>` (hotel category, address, dining, banquet hall, timings) linked to `/rooms`, `/gallery`, `/contact`. |
 | `/gallery` | Pagadala Grand Residency photos | Bapatla hotel room photos, banquet hall photos Bapatla, Bommarillu dining gallery | Visual / Commercial Investigation | Maintain descriptive room/exterior/banquet/dining `alt` text (`ImageGallery` JSON-LD) and category filtering across real property photos. |
-| `/contact` | Pagadala Grand Residency contact number | hotel phone number Bapatla, AG College Road Bapatla hotel directions, room booking enquiry Bapatla | Navigational / Transactional | Display exact NAP (`+91 85218 06846`, Ward No. 20, 12-4-4 AG College Rd), Google Maps coordinates (`15.9016485, 80.4681208`), arrival guide link (`/blog/how-to-reach-bapatla-by-train-road-and-air`), and direct WhatsApp enquiry form. |
+| `/contact` | Pagadala Grand Residency contact number | hotel phone number Bapatla, AG College Road Bapatla hotel directions, room booking enquiry Bapatla | Navigational / Transactional | Display exact NAP (`+91 96944 69380`, Ward No. 20, 12-4-4 AG College Rd), Google Maps coordinates (`15.9016485, 80.4681208`), arrival guide link (`/blog/how-to-reach-bapatla-by-train-road-and-air`), and direct WhatsApp enquiry form. |
 | `/blog` | Bapatla travel guide | places to visit in Bapatla, Suryalanka Beach guide, Bapatla hotel blog | Informational Hub | Curate topic-clustered guides across `Travel Guides`, `Local Attractions`, `Stay Experience`, `Food & Dining`, and `Events & Culture` with client-side search, category filters, and pagination. |
 | `/blog/suryalanka-beach-complete-travel-guide-bapatla` | Suryalanka Beach travel guide Bapatla | Suryalanka Beach sunrise timing, stay near Suryalanka Beach | Informational / Trip Planning | Highlight sunrise tips, seasonal months, and proximity to Pagadala Grand Residency with links to `/rooms`. |
 | `/blog/vodarevu-beach-coastal-day-trip-from-bapatla` | Vodarevu Beach Bapatla trip | Vodarevu coast Andhra Pradesh, quiet beach near Bapatla | Informational | Pair coastal fishing-harbour ambience with Bapatla stay planning. |

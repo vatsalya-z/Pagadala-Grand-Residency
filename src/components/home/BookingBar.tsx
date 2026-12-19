@@ -127,7 +127,7 @@ export function BookingBar() {
                 </p>
                 <p className="text-[#5E5C54]">
                   {isWhatsAppConfigured
-                    ? "Your stay enquiry is ready for WhatsApp (+91 85218 06846). If WhatsApp did not open automatically, copy or open it directly below."
+                    ? `Your stay enquiry is ready for WhatsApp (${businessConfig.contact.phoneDisplay ?? "+91 96944 69380"}). If WhatsApp did not open automatically, copy or open it directly below.`
                     : "Copy your stay enquiry below or reach us via the Contact page."}
                 </p>
                 <pre className="mt-2 whitespace-pre-wrap rounded-lg border border-[#E8E1D5] bg-white p-3 font-sans text-xs text-[#20231F]">

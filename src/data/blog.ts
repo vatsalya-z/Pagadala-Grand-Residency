@@ -431,14 +431,14 @@ export const blogPosts: BlogPost[] = [
     tags: ["Check-In Guide", "Direct Enquiry", "WhatsApp Booking"],
     keyTakeaways: [
       "Standard Check-in time is 12:00 PM and Check-out time is 11:00 AM.",
-      "Enquire directly via WhatsApp or call +91 85218 06846 for current room availability and tariff details.",
+      "Enquire directly via WhatsApp or call +91 96944 69380 for current room availability and tariff details.",
       "Carry valid government-issued photo identification for all adult guests at check-in.",
     ],
     sections: [
       {
         heading: "Fast Direct Enquiries Without Middlemen",
         paragraphs: [
-          "Using our bottom stay enquiry bar or contacting our front desk directly on +91 85218 06846 connects you straight to the property team. Share your check-in date, check-out date, guest count, and preferred room type (Executive, Deluxe, or Suite) for prompt confirmation.",
+          "Using our bottom stay enquiry bar or contacting our front desk directly on +91 96944 69380 connects you straight to the property team. Share your check-in date, check-out date, guest count, and preferred room type (Executive, Deluxe, or Suite) for prompt confirmation.",
         ],
       },
       {
@@ -588,7 +588,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Planning Your Event Enquiry",
         paragraphs: [
-          "Reach out to our front desk at +91 85218 06846 with your tentative event date, expected guest count, and room requirement so our team can assist with hall and stay planning.",
+          "Reach out to our front desk at +91 96944 69380 with your tentative event date, expected guest count, and room requirement so our team can assist with hall and stay planning.",
         ],
       },
     ],
@@ -645,7 +645,7 @@ export const blogPosts: BlogPost[] = [
     keyTakeaways: [
       "Keep a single coordinator list of guest names, arrival times, and ID documents for smooth group check-in.",
       "Reserve one Suite Room as a central hospitality base for family elders or event organizers.",
-      "Share your group size early via WhatsApp (+91 85218 06846) for coordinated room allocation.",
+      "Share your group size early via WhatsApp (+91 96944 69380) for coordinated room allocation.",
     ],
     sections: [
       {

@@ -15,6 +15,9 @@ interface PageMetadataOptions {
   noIndex?: boolean;
 }
 
+const DEFAULT_GOOGLE_SITE_VERIFICATION =
+  "MKxjk_A9G8aXQegaUevlvn4OX2HWI9qRpu5b0QzEq2c";
+
 export function createPageMetadata({
   title = siteConfig.defaultTitle,
   description = siteConfig.defaultDescription,
@@ -36,7 +39,8 @@ export function createPageMetadata({
       : `${siteConfig.baseUrl}${normalizedPath}`;
 
   const googleVerification =
-    process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() || undefined;
+    process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() ||
+    DEFAULT_GOOGLE_SITE_VERIFICATION;
   const bingVerification =
     process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim() || undefined;
 

@@ -18,12 +18,20 @@ function sendGtagEvent(
 ) {
   if (typeof window === "undefined") return;
   const measurementId = getGaMeasurementId();
-  if (!measurementId || typeof window.gtag !== "function") return;
+  if (measurementId && typeof window.gtag === "function") {
+    window.gtag("event", eventName, {
+      ...params,
+      send_to: measurementId,
+    });
+    return;
+  }
 
-  window.gtag("event", eventName, {
-    ...params,
-    send_to: measurementId,
-  });
+  if (Array.isArray(window.dataLayer)) {
+    window.dataLayer.push({
+      event: eventName,
+      ...params,
+    });
+  }
 }
 
 export function trackPageView(pagePath: string, pageTitle?: string) {
