@@ -39,11 +39,11 @@ export const businessConfig: BusinessConfig = {
     full: "Ward No. 20, 12-4-4, AG College Road, Maddiboinavaripalem, Bapatla, Andhra Pradesh 522101, India",
   },
   contact: {
-    phone: cleanEnv(process.env.NEXT_PUBLIC_HOTEL_PHONE) ?? "+919694469380",
+    phone: cleanEnv(process.env.NEXT_PUBLIC_HOTEL_PHONE) ?? "+916361325137",
     phoneDisplay:
-      cleanEnv(process.env.NEXT_PUBLIC_HOTEL_PHONE_DISPLAY) ?? "+91 96944 69380",
+      cleanEnv(process.env.NEXT_PUBLIC_HOTEL_PHONE_DISPLAY) ?? "+91 63613 25137",
     whatsappNumber:
-      cleanEnv(process.env.NEXT_PUBLIC_HOTEL_WHATSAPP) ?? "919694469380",
+      cleanEnv(process.env.NEXT_PUBLIC_HOTEL_WHATSAPP) ?? "916361325137",
     email: cleanEnv(process.env.NEXT_PUBLIC_HOTEL_EMAIL),
     frontDeskHours: "24 Hours",
   },
